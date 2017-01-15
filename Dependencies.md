@@ -608,7 +608,7 @@ WordNet may be downloaded via;
 OpenGIA Compilation
 =================================
 
-	Compile OpenGIA.exe
+	Compile GIA.exe
 
 		(Linux Only)
 		open SHAREDglobalDefs.h,
