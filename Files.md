@@ -28,7 +28,7 @@ NLP dependency execution scripts should be placed in the same folders as their r
 
 **LRP dependencies** (i.e data for language reduction preprocessor) can be found here;
 
-* [OpenGIALRPDependencies-07July2015.zip](https://sourceforge.net/projects/opengia/files/dependencies/OpenGIALRPDependencies-07July2015.zip) - OpenGIA LRP dependencies
+* [OpenGIALRPDependencies-10March2017.zip](https://sourceforge.net/projects/opengia/files/dependencies/OpenGIALRPDependencies-10March2017.zip) - OpenGIA LRP dependencies
 
 LRP dependencies should be placed in a separate folder (def: "LRPdata"), and referenced via the parameter -lrpfolder (def: same as OpenGIA exe folder). For example, "/home/systemusername/source/LRPdata").
 
@@ -61,20 +61,6 @@ Documentation
 Source documentation has been automatically generated using OpenCS (Code Structure Viewer), and is also available in HTML/SVG form (http://opengia.sourceforge.net/documentation)
 
 * [GIASoftwareDocumentation-03October2016aDRAFT.pdf](https://sourceforge.net/projects/opengia/files/documentation/GIASoftwareDocumentation-03October2016aDRAFT.pdf) - GIA Software Documentation DRAFT (03 October 2016)
-* [OpenGIAsourceAutoDocumentationBasicList-03October2016-html.zip](https://sourceforge.net/projects/opengia/files/documentation/OpenGIAsourceAutoDocumentationBasicList-03October2016-html.zip) - OpenGIA documentation - Basic Function Content (03 October 2016)
-* [OpenGIAsourceAutoDocumentationDetailedList-03October2016-html.zip](https://sourceforge.net/projects/opengia/files/documentation/OpenGIAsourceAutoDocumentationDetailedList-03October2016-html.zip) - OpenGIA documentation - Detailed Function Content (03 October 2016)
-* [OpenGIAsourceAutoDocumentationBasicClassList-03October2016-html.zip](https://sourceforge.net/projects/opengia/files/documentation/OpenGIAsourceAutoDocumentationBasicClassList-03October2016-html.zip) - OpenGIA documentation - Basic Class Content (03 October 2016)
-* [README.txt](https://sourceforge.net/projects/opengia/files/documentation/README.txt) - Copyright information
-
-
-Code Structure
----------
-
-* [OpenGIA-03October2016-codeStructure.svg.zip](https://sourceforge.net/projects/opengia/files/codeStructure/OpenGIA-03October2016-codeStructure.svg.zip) - OpenGIA Code Structure (03 October 2016)
-* [OpenGIA-03October2016-codeStructure.pdf](https://sourceforge.net/projects/opengia/files/codeStructure/OpenGIA-03October2016-codeStructure.pdf) - OpenGIA Code Structure (03 October 2016)
-* [OpenGIA-03October2016-codeStructure-withFunctions.svg.zip](https://sourceforge.net/projects/opengia/files/codeStructure/OpenGIA-03October2016-codeStructure-withFunctions.svg.zip) - OpenGIA Code Structure - with Functions (03 October 2016)
-* [OpenGIA-03October2016-codeStructure-withFunctions.pdf](https://sourceforge.net/projects/opengia/files/codeStructure/OpenGIA-03October2016-codeStructure-withFunctions.pdf) - OpenGIA Code Structure - with Functions (03 October 2016)
-* [README.txt](https://sourceforge.net/projects/opengia/files/codeStructure/README.txt) - Copyright information
 
 
 Examples
