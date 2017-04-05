@@ -608,13 +608,13 @@ WordNet may be downloaded via;
 OpenGIA Compilation
 =================================
 
-	Compile GIA.exe
+	Compile OpenGIA.exe
 
 		(Linux Only)
 		open SHAREDglobalDefs.h,
 			ensure #define LINUX is added
 			ensure only #define COMPILE_GIA is uncommented
-		copy makefile.GIA makefile
+		copy makefile.OpenGIA makefile
 		./clear.bat (rm *.o)
 		make
 
