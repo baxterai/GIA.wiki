@@ -69,7 +69,9 @@ Formal Usage
 	-oppmq [string]    : query semantic network display .ppm raster graphics output filename (def: semanticNetQuery.ppm)
 	-ocffq [string]    : query semantic network NLP parser generated .cff output filename (def: semanticNetQuery.cff)
 	-oall [string]     : semantic network display xml/.svg/.ldr/.ppm default generic output filename (def: semanticNet)
+	#ifdef GIA_QUERY_WRITE_ANSWER_TO_FILE
 	-oanswer [string]  : plain text .txt file containing the answer to the query (def: answer.txt)
+	#endif
 	-notshow           : do not display output in opengl
 	-width [int]       : raster graphics width in pixels (def: 640)
 	-height [int]      : raster graphics height in pixels (def: 480)
@@ -90,20 +92,18 @@ Formal Usage
 	#ifdef GIA_USE_LRP
 	-lrp                               : language reduction preprocessor
 	-olrptxt [string]                  : plain text .txt output filename with GIA language reduction preprocessor applied (def: inputTextWithLRP.txt)
-	-olrptxtnlp [string]               : plain text .txt output filename with GIA language reduction preprocessor applied, word replacement with dummy prepositions/verbs for NLP compatibility (def: inputTextWithLRPforNLPonly.txt)
 	-olrptxtq [string]                 : query plain text .txt output filename with GIA language reduction preprocessor applied (def: inputTextWithLRPQuery.txt)
-	-olrptxtnlpq [string]              : query plain text .txt output filename with GIA language reduction preprocessor applied, word replacement with dummy prepositions/verbs for NLP compatibility (def: inputTextWithLRPforNLPonlyQuery.txt)
 	-lrpfolder [string]                : folder of LRP data files (list of multiword verbs, multiword prepositions etc) (def: same as exe)
 	#endif
 	#ifdef USE_WORDNET
 	-syndet                            : wordnet synonymn detection (0 - off, 1 - during queries only, 2 - during referencing and queries [def])"
 	#endif
 	
-	-workingfolder [string]            : working directory name for input files (def: same as exe)
+	-inputfolder [string]              : input directory name for input files (def: same as exe)
 	-nlprelexfolder [string]           : directory name for Relex (def: same as exe)
 	-nlpstanfordcorenlpfolder [string] : directory name for Stanford Parser (def: same as nlprelexefolder)
 	-nlpstanfordparserfolder [string]  : directory name for Stanford CoreNLP (def: same as nlprelexefolder)
-	-tempfolder [string]               : temp directory name for temporary and output files (def: same as exe)
+	-outputfolder [string]             : output directory name for temporary and output files (def: same as exe)
 
 	-version           : print version
 
