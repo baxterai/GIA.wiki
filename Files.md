@@ -58,7 +58,6 @@ Project files do not include source (which should be downloaded separately and e
 
 Documentation
 ---------
-Source documentation has been automatically generated using OpenCS (Code Structure Viewer), and is also available in HTML/SVG form (http://opengia.sourceforge.net/documentation)
 
 * [GIASoftwareDocumentation-03October2016aDRAFT.pdf](https://sourceforge.net/projects/opengia/files/documentation/GIASoftwareDocumentation-03October2016aDRAFT.pdf) - GIA Software Documentation DRAFT (03 October 2016)
 
