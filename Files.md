@@ -28,7 +28,7 @@ NLP dependency execution scripts should be placed in the same folders as their r
 
 **LRP dependencies** (i.e data for language reduction preprocessor) can be found here;
 
-* [OpenGIALRPDependencies-10March2017.zip](https://sourceforge.net/projects/opengia/files/dependencies/OpenGIALRPDependencies-10March2017.zip) - OpenGIA LRP dependencies
+* [OpenGIALRPDependencies-20April2017.zip](https://sourceforge.net/projects/opengia/files/dependencies/OpenGIALRPDependencies-20April2017.zip) - OpenGIA LRP dependencies
 
 LRP dependencies should be placed in a separate folder (def: "LRPdata"), and referenced via the parameter -lrpfolder (def: same as OpenGIA exe folder). For example, "/home/systemusername/source/LRPdata").
 
