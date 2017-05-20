@@ -22,9 +22,9 @@ Visualisation dependency files should be placed in the OpenGIA temp folder, and 
 
 **NLP dependencies** (i.e scripts for NLP access) can be found here;
 
-* [OpenGIANLPDependencies-07July2015.zip](https://sourceforge.net/projects/opengia/files/dependencies/OpenGIANLPDependencies-07July2015.zip) - OpenGIA NLP dependencies
+* [OpenGIANLPDependencies-19May2017.zip](https://sourceforge.net/projects/opengia/files/dependencies/OpenGIANLPDependencies-19May2017.zip) - OpenGIA NLP dependencies
 
-NLP dependency execution scripts should be placed in the same folders as their respective natural language parsers (eg "/home/systemusername/stanford/parser/stanford-parser-2015-04-20").
+NLP dependency execution scripts should be placed in the same folders as their respective natural language parsers (eg "/home/systemusername/stanford/parser/stanford-parser-2016-10-31").
 
 **LRP dependencies** (i.e data for language reduction preprocessor) can be found here;
 
