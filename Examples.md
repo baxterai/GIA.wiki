@@ -113,6 +113,9 @@ Formal Usage
 	-nlpstanfordcorenlpfolder [string] : directory name for Stanford Parser (def: same as nlprelexefolder)
 	-nlpstanfordparserfolder [string]  : directory name for Stanford CoreNLP (def: same as nlprelexefolder)
 	-outputfolder [string]             : output directory name for temporary and output files (def: same as exe)
+	#ifdef GIA_NLP_CLIENT_SERVER
+	-nlpclient                         : execute NLP as client (requires server to be already started)"
+	#endif
 
 	-version           : print version
 
