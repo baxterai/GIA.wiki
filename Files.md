@@ -18,7 +18,7 @@ OpenGIA requires a number of dependencies, and their installation instructions a
 
 * [OpenGIAvisualisationDependencies.zip](https://sourceforge.net/projects/opengia/files/dependencies/OpenGIAvisualisationDependencies.zip) - OpenGIA visualisation dependencies
 
-Visualisation dependency files should be placed in the OpenGIA temp folder, and referenced via the parameter -tempfolder (def: same as OpenGIA exe folder). For example, "/home/systemusername/source/temp").
+Visualisation dependency files should be placed in the OpenGIA output folder, and referenced via the parameter -outputfolder (def: same as OpenGIA exe folder). For example, "/home/systemusername/source/temp").
 
 **NLP dependencies** (i.e scripts for NLP access) can be found here;
 
