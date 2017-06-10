@@ -3,7 +3,10 @@ Dependencies Introduction (See also GIAglobalDefs.h)
 
 The source for OpenGIA is written in ISO C++, some of which may require ISO/IEC 14882:2011 (C++11).
 
-OpenGIA requires the following software to be pre-installed;
+OpenGIA requires the following software listed below to be pre-installed.
+
+For the installation of optional dependencies please see the [[Files]] wiki page.
+
 
 OpenGIA Execution Dependencies Installation
 =================================
